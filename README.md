@@ -180,16 +180,7 @@ git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
 git push -u origin main
 ```
 
-Replace the remote URL with your own Git repository URL.
 
-## Screenshots / demo
-
-Run the app and capture:
-1. Main task list with status/priority filters
-2. Create or edit task form
-3. Search results and a delete confirmation
-
-You can also record a short screen demonstration showing create → edit → filter/search → delete. Add the images/video to a `screenshots/` folder before committing.
 
 ## Project structure
 
